@@ -1,1 +1,1 @@
-Place your OCR input images in this folder.
+OCR text output files are generated in this folder.
